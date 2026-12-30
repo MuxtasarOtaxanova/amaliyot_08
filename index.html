@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web dasturlash asoslari</title>
+  <style>
+    body { font-family: Verdana, sans-serif; max-width: 760px; margin: auto; padding: 16px; line-height: 1.6; color: #1d2433; background: #fbfcfe; }
+    h1, h2 { color: #1b4fa0; }
+    h2 { border-bottom: 3px solid #f2b705; margin-top: 40px; }
+    nav a { margin-right: 12px; }
+    img, video, iframe, audio { max-width: 100%; }
+    .karta { border: 2px solid #1b4fa0; padding: 0 16px; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #555; padding: 8px; text-align: center; }
+    thead, tfoot { background: #dce8fb; }
+  </style>
+</head>
+<body>
+
+  <h1>Web dasturlash asoslari</h1>
+
+  <!-- Anchor havolalar -->
+  <nav>
+    <a href="#web">Web</a>
+    <a href="#teglar">Teglar</a>
+    <a href="#media">Media</a>
+    <a href="#ai">AI</a>
+    <a href="#jadval">Jadval</a>
+  </nav>
+
+  <h2 id="web">1. Web qanday ishlaydi?</h2>
+  <p><b>Kompyuter</b> ichidagi <b>browser</b> (Chrome, Firefox) sahifani so'raydi. <b>Server</b> javob qaytaradi.</p>
+  <ol>
+    <li>Siz <u>domen</u> yozasiz (masalan, google.com).</li>
+    <li>Browser shu domen qaysi serverda ekanini topadi.</li>
+    <li>Server fayllarni yuboradi. Fayllar <i>hosting</i>da saqlanadi.</li>
+    <li>Browser ularni ekranda ko'rsatadi.</li>
+  </ol>
+
+  <div class="karta">
+    <h3>Frontend va Backend</h3>
+    <p><em>Frontend</em>: foydalanuvchi ko'radigan qism (tugma, rasm, matn).<br>
+    <em>Backend</em>: serverda ishlaydigan qism (login, ma'lumotlar bazasi).</p>
+  </div>
+
+  <h3>HTML, CSS, JavaScript roli</h3>
+  <dl>
+    <dt><strong>HTML</strong></dt>
+    <dd>Sahifaning skeleti: sarlavha, matn, rasm.</dd>
+    <dt><strong>CSS</strong></dt>
+    <dd>Bezak: <span style="color: crimson;">rang</span>, <span style="font-size: 22px;">o'lcham</span>, joylashuv.</dd>
+    <dt><strong>JavaScript</strong></dt>
+    <dd>Harakat: <button onclick="alert('Salom! Men JavaScriptman.')">Meni bos</button></dd>
+  </dl>
+
+  <h3>VS Code ni sozlash</h3>
+  <ul>
+    <li>VS Code o'rnating</li>
+    <li>Extensionlar:
+      <ul>
+        <li>Live Server</li>
+        <li>Prettier</li>
+        <li>Auto Rename Tag</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h2 id="teglar">2. Teglar bilan ishlash</h2>
+  <p><mark>Juft teg</mark> ochiladi va yopiladi: <code>&lt;p&gt;&lt;/p&gt;</code>.
+     <mark>Toq teg</mark> yopilmaydi: <code>&lt;br&gt;</code>, <code>&lt;hr&gt;</code>, <code>&lt;img&gt;</code>.</p>
+  <p><b><i>Nesting</i></b>: oxirgi ochilgan teg birinchi yopiladi.</p>
+  <hr>
+  <h4>h4 sarlavha</h4>
+  <h5>h5 sarlavha</h5>
+  <h6>h6 sarlavha</h6>
+
+  <h3>Block va inline</h3>
+  <div style="background: #dce8fb;">Men div: block element, butun qatorni egallayman.</div>
+  <p>Men <span style="background: #fff1bd;">span</span>: inline element, faqat o'z joyimni egallayman.</p>
+
+  <h2 id="media">3. Rasm, video, audio va havolalar</h2>
+  <img src="https://picsum.photos/id/0/600/300" alt="Stol ustidagi noutbuk" width="600" height="300" loading="lazy">
+
+  <h3>Video</h3>
+  <video src="https://www.w3schools.com/html/mov_bbb.mp4" controls width="400"></video>
+
+  <h3>Audio</h3>
+  <audio src="https://www.w3schools.com/html/horse.mp3" controls></audio>
+
+  <h3>iframe</h3>
+  <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=71.60,40.97,71.74,41.03" title="Namangan xaritasi" width="600" height="300"></iframe>
+
+  <h3>Havolalar</h3>
+  <ul>
+    <li><a href="https://developer.mozilla.org" target="_blank" rel="noopener noreferrer">MDN (yangi oynada)</a></li>
+    <li><a href="index.html" download>Shu sahifani yuklab olish</a></li>
+    <li><a href="tel:+998900000000">Qo'ng'iroq qilish</a></li>
+    <li><a href="mailto:ustoz@example.com">Xat yozish</a></li>
+    <li><a href="#">Yuqoriga qaytish</a></li>
+  </ul>
+
+  <h2 id="ai">4. Sun'iy intellekt</h2>
+  <p><strong>AI</strong>: odamdek "fikr talab qiladigan" ishlarni bajaradigan dastur. <strong>LLM</strong>: juda ko'p matndan o'rganib, keyingi so'z bo'lagini taxmin qiladigan model.</p>
+  <ul>
+    <li><b>ChatGPT</b> (OpenAI): GPT modellari</li>
+    <li><b>Claude</b> (Anthropic): Fable, Opus, Sonnet, Haiku</li>
+    <li><b>Gemini</b> (Google): Gemini Pro, Flash</li>
+  </ul>
+  <p><b>Token</b>: model o'qiydigan matn bo'lagi. Sinab ko'ring:
+    <a href="https://gpt-tokenizer.dev" target="_blank" rel="noopener noreferrer">gpt-tokenizer.dev</a></p>
+  <p><b>Vibe coding</b>: AIga so'z bilan tushuntirib kod yozdirish. Tez namuna yasashga foydali.</p>
+  <p><b>Qachon o'zing yozasan?</b> O'rganayotganda va kodni tushunishing shart bo'lganda.</p>
+  <p><b>Hallucination</b>: AI ishonch bilan noto'g'ri javob berishi. Doim tekshiring!</p>
+
+  <h3>AI topshiriqlari</h3>
+  <ol>
+    <li>AIdan HTML nima ekanini 3 darajada so'rang: bolaga, talabaga, dasturchiga.</li>
+    <li>AI yozgan HTML kodni qatorma-qator o'qib, har bir qatorni izohlang.</li>
+  </ol>
+
+  <!-- Jadval -->
+  <h2 id="jadval">5. Dars jadvali</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Hafta</th>
+        <th>Kun</th>
+        <th>Mavzu</th>
+        <th>Amaliyot</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1-hafta</td>
+        <td>Dushanba</td>
+        <td>Web asoslari</td>
+        <td>VS Code o'rnatish</td>
+      </tr>
+      <tr>
+        <td>1-hafta</td>
+        <td>Chorshanba</td>
+        <td>HTML teglar</td>
+        <td>Birinchi sahifa</td>
+      </tr>
+      <tr>
+        <td>2-hafta</td>
+        <td>Dushanba</td>
+        <td>Media va havolalar</td>
+        <td>Galereya</td>
+      </tr>
+      <tr>
+        <td>2-hafta</td>
+        <td>Chorshanba</td>
+        <td>Loyiha himoyasi</td>
+        <td>Taqdimot</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td>Jami</td>
+        <td>4 ta dars</td>
+        <td>4 ta mavzu</td>
+        <td>4 ta amaliyot</td>
+      </tr>
+    </tfoot>
+  </table>
+
+</body>
+</html>
